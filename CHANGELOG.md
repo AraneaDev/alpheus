@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/AraneaDev/alpheus/compare/v0.2.0...v0.2.1) (2026-12-12)
+
+
+### Fixes
+
+* ignore release configuration changes ([#19](https://github.com/AraneaDev/alpheus/issues/19)) ([1e19288](https://github.com/AraneaDev/alpheus/commit/1e192882c7b6d9287808bd2cf17e8b4595dc066d))
+
 ## [0.2.0](https://github.com/AraneaDev/alpheus/compare/v0.1.5...v0.2.0) (2026-09-16)
 
 
