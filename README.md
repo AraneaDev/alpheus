@@ -9,7 +9,15 @@
 [Install](#install) · [Documentation](https://araneadev.github.io/alpheus/) · [Tool page](https://aranea.dev/tools/alpheus)
 
 [![Release](https://img.shields.io/github/v/release/AraneaDev/alpheus?label=release&include_prereleases)](https://github.com/AraneaDev/alpheus/releases)
-[![Tests](https://img.shields.io/badge/tests-102%20passing-2b8a3e)](test/)
+[![Tool page](https://img.shields.io/badge/tool%20page-aranea.dev-0b7285)](https://aranea.dev/tools/alpheus)
+[![CI](https://img.shields.io/github/actions/workflow/status/AraneaDev/alpheus/ci.yml?label=CI)](https://github.com/AraneaDev/alpheus/actions/workflows/ci.yml)
+[![Tests](https://img.shields.io/badge/tests-233%20passing-2b8a3e)](test/)
+[![License](https://img.shields.io/github/license/AraneaDev/alpheus?label=license&color=yellow)](./LICENSE)
+[![Language](https://img.shields.io/github/languages/top/AraneaDev/alpheus)](https://github.com/AraneaDev/alpheus)
+[![Last commit](https://img.shields.io/github/last-commit/AraneaDev/alpheus?label=last%20commit)](https://github.com/AraneaDev/alpheus/commits/main)
+[![Platform](https://img.shields.io/badge/tested%20on-Linux%20%7C%20macOS-364fc7)](https://github.com/AraneaDev/alpheus/actions/workflows/ci.yml)
+[![Conventional Commits](https://img.shields.io/badge/commits-conventional-fe5196?logo=conventionalcommits&logoColor=white)](https://www.conventionalcommits.org/)
+[![Status](https://img.shields.io/badge/status-pre--release-orange)](#install)
 
 </div>
 
