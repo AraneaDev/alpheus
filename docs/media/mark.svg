@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Alpheus · 清</title>
+  <rect width="64" height="64" rx="8" fill="#08090b"/>
+  <path d="M6 9L15 15M4 23L13 29M6 55L16 38M22 12H52M24 20H55M19 28H60M39 4V28M26 59V35H53V57H45M26 43H53M26 50H53" fill="none" stroke="#3bff9e" stroke-width="4" stroke-linejoin="miter"/>
+  <circle cx="56" cy="8" r="3" fill="#957aff"/>
+</svg>

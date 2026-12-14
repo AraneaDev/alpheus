@@ -3,7 +3,7 @@
     "**/*.md"
   ],
   "ignores": [
-    "node_modules",
+    "node_modules/**", "website/node_modules/**",
     "dist",
     "coverage",
     "docs/**",
