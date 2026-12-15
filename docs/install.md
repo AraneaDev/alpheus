@@ -35,7 +35,7 @@ Bun, then run `alpheus demo` to try it on sample data.
 <!-- x-release-please-start-version -->
 
 ```bash
-bun install -g github:AraneaDev/alpheus#v0.2.1
+bun install -g github:AraneaDev/alpheus#v1.0.0
 ```
 <!-- x-release-please-end -->
 
