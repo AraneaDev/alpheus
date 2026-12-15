@@ -12,6 +12,7 @@
       "exclude-paths": ["README.md", "CHANGELOG.md", "docs", "test", "tests", ".github", "assets"],
       "extra-files": [
         "README.md",
+        "docs/install.md",
         {
           "type": "json",
           "path": ".claude-plugin/plugin.json",
