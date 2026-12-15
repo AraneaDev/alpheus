@@ -6,7 +6,7 @@
 
 **Catch debug leftovers before you commit.**
 
-[Install](#install) · [Documentation](https://araneadev.github.io/alpheus/) · [Tool page](https://aranea.dev/tools/alpheus)
+[Install](#install) · [Documentation](https://alpheus.aranea.dev/) · [Tool page](https://aranea.dev/tools/alpheus)
 
 [![Release](https://img.shields.io/github/v/release/AraneaDev/alpheus?label=release&include_prereleases)](https://github.com/AraneaDev/alpheus/releases)
 [![Tool page](https://img.shields.io/badge/tool%20page-aranea.dev-0b7285)](https://aranea.dev/tools/alpheus)

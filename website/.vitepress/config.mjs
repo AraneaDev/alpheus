@@ -5,7 +5,7 @@ import { fileURLToPath, URL } from 'node:url'
 
 const docs = fileURLToPath(new URL('../../docs/', import.meta.url))
 const repository = 'https://github.com/AraneaDev/alpheus'
-const base = '/alpheus/'
+const base = '/'
 const logo = 'data:image/svg+xml,' + encodeURIComponent(readFileSync(resolve(docs, 'media/mark.svg'), 'utf8'))
 const excluded = ['superpowers', 'audits']
 
@@ -49,7 +49,7 @@ function repositoryLinks(md) {
   })
 }
 
-const card = 'https://araneadev.github.io/alpheus/og-image.png'
+const card = 'https://alpheus.aranea.dev/og-image.png'
 const cardAlt = "Alpheus — Catch debug leftovers before you commit."
 
 export default defineConfig({
