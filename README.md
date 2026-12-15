@@ -44,13 +44,15 @@ Start a new Claude Code session and run `/alpheus` to scan the working tree. The
 
 For the interactive review, install the CLI separately. You can also use it without Claude Code.
 
+**Upgrading an existing global Bun installation?** Run `bun remove -g alpheus` first. Installing a new Git tag over an older one can leave the old executable in place. Your repository backups stay in `.alpheus/backups/`.
+
 <!-- x-release-please-start-version -->
 ```bash
 bun install -g github:AraneaDev/alpheus#v1.0.0
 ```
 <!-- x-release-please-end -->
 
-To upgrade from 0.x, repeat the CLI install command or follow the [plugin update instructions](docs/install.md#update-the-plugin). Existing backups stay in `.alpheus/backups/` in each repository.
+For Claude Code, follow the [plugin update instructions](docs/install.md#update-the-plugin).
 
 ## Try a review
 

@@ -29,8 +29,16 @@ Restart Claude Code to load the updated hooks.
 
 ## Install or update the standalone CLI
 
-The interactive review runs in your terminal. Install the tagged release with
-Bun, then run `alpheus demo` to try it on sample data.
+If you already installed the CLI globally with Bun, remove the old package first.
+Bun 1.4.0 can report the new Git tag while still running the previous version.
+Your backups stay in `.alpheus/backups/` in each repository.
+
+```sh
+bun remove -g alpheus
+```
+
+For a new installation or after removal, install the tagged release below.
+Run `alpheus demo` to try the interactive review on sample data.
 
 <!-- x-release-please-start-version -->
 
