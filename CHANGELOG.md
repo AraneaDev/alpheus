@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.0](https://github.com/AraneaDev/alpheus/compare/v0.2.1...v1.0.0) (2026-12-15)
+
+
+### Fixes
+
+* run plugin scans without installing the interactive CLI dependencies ([#33](https://github.com/AraneaDev/alpheus/issues/33)) ([8fb40d7](https://github.com/AraneaDev/alpheus/commit/8fb40d7e41a8b564a19f596f66e4292e3f2d8c4a))
+
 ## [0.2.1](https://github.com/AraneaDev/alpheus/compare/v0.2.0...v0.2.1) (2026-12-12)
 
 
