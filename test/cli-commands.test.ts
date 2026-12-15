@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, spyOn } from 'bun:test'
-import { mkdirSync, readFileSync, rmSync, unlinkSync, writeFileSync } from 'fs'
+import { cpSync, mkdirSync, readFileSync, rmSync, unlinkSync, writeFileSync } from 'fs'
 import { join } from 'path'
 import { main } from '../src/cli.ts'
 
@@ -34,6 +34,36 @@ describe('CLI Commands Dispatching', () => {
 
   afterEach(() => {
     rmSync(tmpDir, { recursive: true, force: true })
+  })
+
+  it('runs the plugin scan without installed UI dependencies or network access', () => {
+    const plugin = join(tmpDir, '.git', 'plugin')
+    cpSync(join(import.meta.dir, '../src'), join(plugin, 'src'), { recursive: true })
+    writeFileSync(join(tmpDir, 'file.ts'), 'export const x = 1\nconsole.log("debug")\n')
+    const result = Bun.spawnSync([process.execPath, '--no-install', join(plugin, 'src/cli.ts'), 'check', '--json'], {
+      cwd: tmpDir,
+      env: { ...process.env, HOME: plugin, BUN_INSTALL: join(plugin, '.bun'), BUN_INSTALL_CACHE_DIR: join(plugin, 'cache') },
+    })
+    expect(result.stderr.toString()).toBe('')
+    expect(result.exitCode).toBe(1)
+    expect(JSON.parse(result.stdout.toString())).toMatchObject([{ filePath: 'file.ts', category: 'LOG' }])
+  })
+
+  it('opens the interactive review with sample data only for the demo', async () => {
+    const tui = await import('../src/tui/app.tsx')
+    const launch = spyOn(tui, 'runTui').mockResolvedValue(0)
+    const original = Object.getOwnPropertyDescriptor(process.stdin, 'isTTY')
+    try {
+      Object.defineProperty(process.stdin, 'isTTY', { value: true, configurable: true })
+      expect(await main(['demo'], tmpDir)).toBe(0)
+      expect(launch.mock.calls[0]?.[2]?.length).toBeGreaterThan(0)
+      expect(await main([], tmpDir)).toBe(0)
+      expect(launch.mock.calls[1]).toEqual([tmpDir])
+    } finally {
+      launch.mockRestore()
+      if (original) Object.defineProperty(process.stdin, 'isTTY', original)
+      else Reflect.deleteProperty(process.stdin, 'isTTY')
+    }
   })
 
   it('should handle help command and return 0', async () => {

@@ -14,15 +14,30 @@ claude plugin marketplace add https://github.com/AraneaDev/aranea-marketplace
 claude plugin install alpheus@aranea
 ```
 
-Hooks bind when a session starts, so start a new session after installing.
+Start a new Claude Code session and run `/alpheus` to scan the working tree.
+The plugin checks Bash calls to `git commit` and can block a commit when it
+finds likely leftovers. Scanning works without the standalone CLI.
 
-### The CLI on its own
+## Update the plugin
 
-Alpheus is not on npm. The CLI installs from this repository, with or without Claude Code:
+```sh
+claude plugin marketplace update aranea
+claude plugin update alpheus@aranea
+```
+
+Restart Claude Code to load the updated hooks.
+
+## Install or update the standalone CLI
+
+The interactive review runs in your terminal. Install the tagged release with
+Bun, then run `alpheus demo` to try it on sample data.
+
+<!-- x-release-please-start-version -->
 
 ```bash
-bun install -g github:AraneaDev/alpheus
+bun install -g github:AraneaDev/alpheus#v0.2.1
 ```
+<!-- x-release-please-end -->
 
 Every released version is listed on the
 [releases page](https://github.com/AraneaDev/alpheus/releases).

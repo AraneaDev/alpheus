@@ -7,7 +7,6 @@ import { listBackups } from './safety/backup.ts'
 import { purgeMiasma } from './safety/mutator.ts'
 import { restoreBackup } from './safety/restore.ts'
 import type { UnverifiableReason } from './scanner/types.ts'
-import { runTui } from './tui/app.tsx'
 import { DEMO_ITEMS } from './tui/demo.ts'
 
 /**
@@ -248,6 +247,7 @@ export async function main(
       console.log(formatTable(DEMO_ITEMS))
       return 0
     }
+    const { runTui } = await import('./tui/app.tsx')
     return await runTui(cwd, undefined, DEMO_ITEMS)
   }
 
@@ -265,6 +265,8 @@ export async function main(
     return actionable.length === 0 ? 0 : 1
   }
 
+  // The Claude Code plugin ships without React and Ink. Only the interactive CLI needs them.
+  const { runTui } = await import('./tui/app.tsx')
   return await runTui(cwd)
 }
 
