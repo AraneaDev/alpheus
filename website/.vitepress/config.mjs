@@ -86,13 +86,13 @@ export default defineConfig({
   themeConfig: {
     footer: {
       message: 'Built by <a href="https://tim-schipper.nl/en">Tim Schipper</a> and released as open source under <a href="https://aranea.dev">aranea.dev</a>.',
-      copyright: '<a href="https://aranea.dev/tools/alpheus">Alpheus on aranea.dev</a> · Released under the MIT license.',
+      copyright: '<a href="https://aranea.dev/tools">Tools on aranea.dev</a> · Released under the MIT license.',
     },
     logo: { src: logo, alt: '' },
     search: { provider: 'local' },
     nav: [
       { text: 'All pages', link: '/all-pages' },
-      { text: 'Alpheus on Aranea', link: 'https://aranea.dev/tools/alpheus' },
+      { text: 'Tools on Aranea', link: 'https://aranea.dev/tools' },
     ],
     sidebar: sidebar.filter(section => section.items.length),
     socialLinks: [{ icon: 'github', link: repository }],

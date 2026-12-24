@@ -1,31 +1,25 @@
-# Install the CLI or plugin
+# Install the CLI
+
+> [!WARNING]
+> **Retired on 2026-12-24.** Alpheus is no longer maintained. It can flag working code, such as
+> normal CLI output and paths in test fixtures, and it selects those findings for removal by
+> default. If you still use it, check every selected finding before you purge.
 
 ## Requirements
 
 [Bun](https://bun.sh/) 1.1 or newer and git 2.25 or newer, and nothing else. Alpheus makes no
 network request of any kind, has no API key and sends no telemetry.
 
-## Install
+## Remove the plugin
 
-Install from the Aranea marketplace:
-
-```sh
-claude plugin marketplace add https://github.com/AraneaDev/aranea-marketplace
-claude plugin install alpheus@aranea
-```
-
-Start a new Claude Code session and run `/alpheus` to scan the working tree.
-The plugin checks Bash calls to `git commit` and can block a commit when it
-finds likely leftovers. Scanning works without the standalone CLI.
-
-## Update the plugin
+The plugin is no longer listed in the Aranea marketplace. If you installed it before, its hook can
+still block a commit. Remove it with:
 
 ```sh
-claude plugin marketplace update aranea
-claude plugin update alpheus@aranea
+claude plugin uninstall alpheus@aranea
 ```
 
-Restart Claude Code to load the updated hooks.
+Start a new Claude Code session afterwards.
 
 ## Install or update the standalone CLI
 

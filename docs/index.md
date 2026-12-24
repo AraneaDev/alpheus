@@ -15,6 +15,11 @@ hero:
       link: /review
 ---
 
+> [!WARNING]
+> **Retired on 2026-12-24.** Alpheus is no longer maintained. It can flag working code, such as
+> normal CLI output and paths in test fixtures, and it selects those findings for removal by
+> default. If you still use it, check every selected finding before you purge.
+
 <div class="kn-frame">
 <img src="./images/tui.svg" width="798" height="420" alt="Alpheus lists findings on the left and marks the selected line in its source file on the right.">
 </div>
